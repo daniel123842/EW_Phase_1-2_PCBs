@@ -3017,7 +3017,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "25.5k"
 			(at 123.19 81.2799 0)
 			(effects
 				(font
@@ -3026,7 +3026,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 118.872 80.01 90)
 			(effects
 				(font
@@ -3420,7 +3420,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "10k"
 			(at 113.03 82.55 90)
 			(effects
 				(font
@@ -3428,7 +3428,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 113.03 88.138 90)
 			(effects
 				(font
@@ -4327,25 +4327,24 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "d50ab413-3bf5-49d9-a11b-df4464abc671")
 		(property "Reference" "R3"
-			(at 163.83 85.09 90)
+			(at 164.846 85.598 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "R"
-			(at 163.83 87.63 90)
+		(property "Value" "330k"
+			(at 164.846 88.138 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 163.83 93.218 90)
 			(effects
 				(font

@@ -1519,7 +1519,7 @@
 				)
 			)
 		)
-		(property "Value" "IRM-01-3.3"
+		(property "Value" "IRM-05-12"
 			(at 229.87 111.76 0)
 			(effects
 				(font

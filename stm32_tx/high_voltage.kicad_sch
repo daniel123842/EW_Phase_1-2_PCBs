@@ -6,6 +6,48 @@
 	(paper "A4")
 	(lib_symbols)
 	(sheet
+		(at 40.64 135.89)
+		(size 58.42 34.29)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "11157c8b-de18-4bff-90ba-0859ee33058d")
+		(property "Sheetname" "High Voltage 5V Buck"
+			(at 40.64 135.1784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "high_voltage_5V_buck.kicad_sch"
+			(at 40.64 170.7646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "stm32_tx"
+				(path "/efc6dd2d-ba7a-4354-8f61-3b228fddeb89/373795fd-f3fd-4dd5-a0ba-b30cc9dabe78"
+					(page "14")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 120.65 73.66)
 		(size 53.34 38.1)
 		(exclude_from_sim no)
