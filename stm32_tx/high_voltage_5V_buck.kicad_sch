@@ -1601,12 +1601,6 @@
 		(uuid "3ca37dd4-4e9b-4b20-8a13-b0ce63f92cf9")
 	)
 	(junction
-		(at 82.55 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "41a8b6f2-d9ba-4ab3-9921-c8c18f2f6529")
-	)
-	(junction
 		(at 171.45 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1635,6 +1629,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cc3a7f57-dc01-4240-b8bd-3a30506d2bcd")
+	)
+	(junction
+		(at 82.55 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dcd37863-3f85-410f-925f-2e552b3febbe")
 	)
 	(wire
 		(pts
@@ -1778,6 +1778,16 @@
 	)
 	(wire
 		(pts
+			(xy 71.12 96.52) (xy 71.12 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75e561bb-e952-4b44-a66d-d6d4bbd95c22")
+	)
+	(wire
+		(pts
 			(xy 148.59 101.6) (xy 148.59 96.52)
 		)
 		(stroke
@@ -1818,7 +1828,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 96.52) (xy 82.55 96.52)
+			(xy 71.12 96.52) (xy 82.55 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1979,6 +1989,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+12V")
+		(at 71.12 93.98 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "17cd176e-84e7-4675-bd24-7057c3ab6d6d")
+		(property "Reference" "#PWR076"
+			(at 71.12 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+12V_HV"
+			(at 71.12 88.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 71.12 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ab1371df-0212-4707-bc97-5d909770d652")
+		)
+		(instances
+			(project "stm32_tx"
+				(path "/efc6dd2d-ba7a-4354-8f61-3b228fddeb89/373795fd-f3fd-4dd5-a0ba-b30cc9dabe78/11157c8b-de18-4bff-90ba-0859ee33058d"
+					(reference "#PWR076")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 82.55 109.22 0)
 		(unit 1)
@@ -1997,7 +2073,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND_LV"
+		(property "Value" "GND_HV"
 			(at 82.55 114.3 0)
 			(effects
 				(font
@@ -2428,7 +2504,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND_LV"
+		(property "Value" "GND_HV"
 			(at 119.38 124.46 0)
 			(effects
 				(font
@@ -2494,7 +2570,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND_LV"
+		(property "Value" "GND_HV"
 			(at 189.23 138.43 0)
 			(effects
 				(font
@@ -2536,72 +2612,6 @@
 			(project "stm32_tx"
 				(path "/efc6dd2d-ba7a-4354-8f61-3b228fddeb89/373795fd-f3fd-4dd5-a0ba-b30cc9dabe78/11157c8b-de18-4bff-90ba-0859ee33058d"
 					(reference "#PWR081")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+12V")
-		(at 69.85 96.52 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "baeefb48-7663-4872-8a1d-dd08c367fae2")
-		(property "Reference" "#PWR076"
-			(at 69.85 100.33 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+12V_LV"
-			(at 71.374 93.218 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 69.85 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 69.85 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 69.85 96.52 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "8c497a98-a34e-40d2-9860-a576d2e25069")
-		)
-		(instances
-			(project "stm32_tx"
-				(path "/efc6dd2d-ba7a-4354-8f61-3b228fddeb89/373795fd-f3fd-4dd5-a0ba-b30cc9dabe78/11157c8b-de18-4bff-90ba-0859ee33058d"
-					(reference "#PWR076")
 					(unit 1)
 				)
 			)
@@ -2970,7 +2980,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND_LV"
+		(property "Value" "GND_HV"
 			(at 171.45 115.57 0)
 			(effects
 				(font
@@ -3036,7 +3046,7 @@
 				(hide yes)
 			)
 		)
-		(property "Value" "GND_LV"
+		(property "Value" "GND_HV"
 			(at 156.21 115.57 0)
 			(effects
 				(font
